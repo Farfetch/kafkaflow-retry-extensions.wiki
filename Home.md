@@ -1,4 +1,4 @@
-## Welcome to the kafka-flow-retry-extensions wiki!()
+## Welcome to the kafka-flow-retry-extensions wiki!
 
 KafkaFlow Retry is a .NET framework to implement easy resilience on consumers.
 
